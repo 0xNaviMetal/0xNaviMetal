@@ -1,30 +1,11 @@
-<div align="center">
-  <img src="https://i.pinimg.com/originals/a2/22/e7/a222e705bfa7875960010eb305c451b6.gif" width="100%" alt="Cyberpunk Anime Hacker Header" />
-  <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3300&pause=900&color=7B2FBE&center=true&vCenter=true&width=700&lines=welcome+to+Slimane+Boucetta's+world;an+embedded+systems+developer." alt="Typing SVG" />
-<div align="center">
-
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Courier+New&size=20&duration=3000&pause=500&color=4169E1&background=000000FF&center=true&vCenter=true&width=700&lines=%3E_+Talking+directly+to+the+silicon...;%3E_+Bare-metal+C%2FC%2B%2B+for+ARM%2C+AVR%2C;%3E_+Custom+FPGA+%26+PCB+Design;%3E_%26Real-Time+Systems;%3E_+IoT%2FOTA+%26+Security+Architecture)](https://github.com/0xNaviMetal)
-
-
-
 
 ---
 
 
 
-**EEE Student  ❖  Embedded Hardware & Firmware Developer  ❖  Embedded Security Enthusiast**
+**EEE Student  ❖ 
 
-> I do not rely on HAL layers or abstractions;  
-> I talk directly to the **silicon**.
 
-My world:  
--  Bare-metal C/C++ for ARM, AVR
--  Custom FPGA & PCB design (analog/digital, SMPS, timing)
--  bootloaders, board bring-up
--  IoT/OTA, OSI stack
--  DSP, sensors, signals
 
 ---
 
